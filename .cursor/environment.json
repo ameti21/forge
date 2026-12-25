@@ -1,0 +1,4 @@
+{
+  "name": "Forge (personal)",
+  "install": "export NVM_DIR=\"$HOME/.nvm\"; [ -s \"$NVM_DIR/nvm.sh\" ] && . \"$NVM_DIR/nvm.sh\"; nvm install 22; nvm use 22; npm ci"
+}
